@@ -1,0 +1,9 @@
+.hgfx{max-width:440px;margin:auto}.hgfx svg{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 28px rgba(212,175,55,.25))}
+.ring{transform-origin:200px 200px;animation:spin 36s linear infinite}.r2{animation-duration:24s;animation-direction:reverse}
+.sq{animation:fl 5s ease-in-out infinite}.s1{animation-delay:-1.3s}.s2{animation-delay:-2.6s}.s3{animation-delay:-3.9s}@keyframes fl{50%{transform:translateY(-12px)}}
+.flow{stroke-dasharray:6 8;animation:dash 3s linear infinite}@keyframes dash{to{stroke-dashoffset:-56}}.pulse{transform-origin:200px 200px;animation:pl 2.4s ease-in-out infinite}@keyframes pl{50%{transform:scale(1.5)}}
+body{animation:pin .6s ease both}body.leave{opacity:0;transition:opacity .25s}@keyframes pin{from{opacity:0}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+.orbit{animation:spin 40s linear infinite}.orb img{animation:spin 40s linear infinite reverse}@keyframes spin{to{transform:rotate(360deg)}}
+.big{background:var(--gr);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:sh 6s ease infinite alternate}@keyframes sh{to{background-position:100%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}

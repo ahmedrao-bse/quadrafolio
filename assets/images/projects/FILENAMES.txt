@@ -1,0 +1,15 @@
+To use your own picture, copy it here and add a line in js/project-images.js. Project keys:
+
+arduino-based-solar-powered-obstacle-avoiding-car   <-  Arduino-based Solar-Powered Obstacle-Avoiding Car
+beyond-the-screen-media-and-entertainment-website   <-  Beyond the Screen: Media and Entertainment Website
+bookstore-inventory-management-system   <-  Bookstore Inventory Management System
+hotel-and-parking-management-system   <-  Hotel and Parking Management System
+hotel-management-system   <-  Hotel Management System
+obstacle-avoiding-car   <-  Obstacle Avoiding Car
+personal-portfolio-website   <-  Personal Portfolio Website
+snake-mania   <-  Snake Mania
+student-attendance-and-registration-system   <-  Student Attendance and Registration System
+student-management-system   <-  Student Management System
+student-performance-evaluation-system   <-  Student Performance Evaluation System
+supermarket-sales-management-system   <-  Supermarket Sales Management System
+task-manager-web-app   <-  Task Manager Web App
